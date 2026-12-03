@@ -3,7 +3,7 @@
   <h1 align="center">container-use</h2>
   <p align="center">Containerized environments for coding agents. (📦🤖) (📦🤖) (📦🤖)</p>
   <p align="center">
-    <img src="https://img.shields.io/badge/stability-experimental-orange.svg" alt="Experimental" />
+    <img src="https://img.shields.io/badge/status-archived-lightgrey.svg" alt="Archived" />
     <a href="https://opensource.org/licenses/Apache-2.0">
       <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg">
     </a>
@@ -15,6 +15,13 @@
     </a>
   </p>
 </div>
+
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.**
+>
+> We do not have the bandwidth to maintain container-use. We are focusing on making [Dagger](https://dagger.io) itself the best build and test environment for agents.
+>
+> The code stays available under the Apache 2.0 license. If you want to continue the project, we welcome forks.
 
 **Container Use** lets coding agents do their work in parallel environments without getting in your way. Go from babysitting one agent at a time to enabling multiple agents to work safely and independently with your preferred stack. See the [full documentation](https://container-use.com).
 
@@ -29,12 +36,6 @@ It's an open-source MCP server that works as a CLI tool with Claude Code, Cursor
 * 🚁 **Direct Intervention**: Drop into any agent's terminal to see their state and take control when they get stuck.
 * 🎮 **Environment Control**: Standard git workflow - just `git checkout <branch_name>` to review any agent's work.
 * 🌎 **Universal Compatibility**: Works with any agent, model, or infrastructure - no vendor lock-in.
-
----
-
-🦺 This project is in early development and actively evolving. Submit issues and/or reach out to us on [Discord](https://container-use.com/discord) in the #container-use channel.
-
----
 
 ## Quick Start
 
