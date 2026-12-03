@@ -58,7 +58,7 @@
       },
       {
         "anchor": "Discord",
-        "href": "https://container-use.com/discord",
+        "href": "https://discord.gg/NQDJTBC6Qk",
         "icon": "discord"
       }
     ]
@@ -71,7 +71,7 @@
     "links": [
       {
         "label": "Support",
-		"href": "https://container-use.com/discord"
+		"href": "https://discord.gg/NQDJTBC6Qk"
       }
     ],
     "primary": {
@@ -83,7 +83,7 @@
   "footer": {
     "socials": {
       "github": "https://github.com/dagger/container-use",
-      "discord": "https://container-use.com/discord"
+      "discord": "https://discord.gg/NQDJTBC6Qk"
     }
   }
 }

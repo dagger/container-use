@@ -7,7 +7,7 @@
     <a href="https://opensource.org/licenses/Apache-2.0">
       <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg">
     </a>
-    <a href="https://container-use.com/discord">
+    <a href="https://discord.gg/NQDJTBC6Qk">
       <img src="https://img.shields.io/discord/707636530424053791?logo=discord&logoColor=white&label=Discord&color=7289DA" alt="Discord">
     </a>
     <a href="https://github.com/clinebot/awesome-claude-code">
@@ -23,7 +23,7 @@
 >
 > The code stays available under the Apache 2.0 license. If you want to continue the project, we welcome forks.
 
-**Container Use** lets coding agents do their work in parallel environments without getting in your way. Go from babysitting one agent at a time to enabling multiple agents to work safely and independently with your preferred stack. See the [full documentation](https://container-use.com).
+**Container Use** lets coding agents do their work in parallel environments without getting in your way. Go from babysitting one agent at a time to enabling multiple agents to work safely and independently with your preferred stack. See the [full documentation](./docs).
 
 <p align='center'>
     <img src='./docs/images/demo.gif' width='700' alt='container-use demo'>
@@ -53,7 +53,7 @@ curl -fsSL https://raw.githubusercontent.com/dagger/container-use/main/install.s
 
 Container Use works with any MCP-compatible agent. The setup is always the same: **add `container-use stdio` as an MCP server**.
 
-**👉 [Complete setup guide for all agents (Cursor, Goose, VSCode, etc.)](https://container-use.com/quickstart)**
+**👉 [Complete setup guide for all agents (Cursor, Goose, VSCode, etc.)](./docs/quickstart.mdx)**
 
 **Example with Claude Code:**
 
