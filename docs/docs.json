@@ -9,6 +9,10 @@
     "dark": "#0D9373"
   },
   "favicon": "/images/dagger-icon.png",
+  "banner": {
+    "content": "**Container Use is archived and no longer maintained.** We are focusing on making [Dagger](https://dagger.io) the best build and test environment for agents. We welcome community forks.",
+    "dismissible": false
+  },
   "redirects": [
     {
       "source": "/discord",
