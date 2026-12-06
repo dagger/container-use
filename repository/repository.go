@@ -116,6 +116,15 @@ func OpenWithBasePath(ctx context.Context, repo string, basePath string) (*Repos
 		lockManager:  NewRepositoryLockManager(userRepoPath),
 	}
 
+	expandedForkPath, err := homedir.Expand(r.forkRepoPath)
+	if err != nil {
+		return nil, fmt.Errorf("expand fork repository path: %w", err)
+	}
+	r.forkRepoPath, err = validateForkRepoPath(r.getRepoPath(), expandedForkPath)
+	if err != nil {
+		return nil, err
+	}
+
 	if err := r.ensureFork(ctx); err != nil {
 		return nil, fmt.Errorf("unable to fork the repository: %w", err)
 	}
